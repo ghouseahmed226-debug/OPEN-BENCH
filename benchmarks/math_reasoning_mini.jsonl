@@ -1,0 +1,10 @@
+{"id":"math-01","prompt":"What is 17 + 25? Answer with just the number.","expected_output":"42","category":"math_reasoning","language":"en"}
+{"id":"math-02","prompt":"What is 12 * 8? Answer with just the number.","expected_output":"96","category":"math_reasoning","language":"en"}
+{"id":"math-03","prompt":"Solve for x: 2x + 6 = 14. Answer with just the number.","expected_output":"4","category":"math_reasoning","language":"en"}
+{"id":"math-04","prompt":"What is 15% of 200? Answer with just the number.","expected_output":"30","category":"math_reasoning","language":"en"}
+{"id":"math-05","prompt":"A train travels 60 km in 1 hour. How many km does it travel in 2.5 hours at constant speed? Answer with just the number.","expected_output":"150","category":"math_reasoning","language":"en"}
+{"id":"math-06","prompt":"What is the square root of 144? Answer with just the number.","expected_output":"12","category":"math_reasoning","language":"en"}
+{"id":"math-07","prompt":"What is the area of a rectangle with width 7 and height 9? Answer with just the number.","expected_output":"63","category":"math_reasoning","language":"en"}
+{"id":"math-08","prompt":"If a notebook costs $3 and you buy 7 notebooks, how much do you spend in dollars? Answer with just the number.","expected_output":"21","category":"math_reasoning","language":"en"}
+{"id":"math-09","prompt":"What is 100 - 37? Answer with just the number.","expected_output":"63","category":"math_reasoning","language":"en"}
+{"id":"math-10","prompt":"What is the sum of interior angles of a triangle in degrees? Answer with just the number.","expected_output":"180","category":"math_reasoning","language":"en"}

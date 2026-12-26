@@ -1,0 +1,14 @@
+.git
+.github
+node_modules
+apps/web/.next
+apps/web/node_modules
+__pycache__
+*.pyc
+*.db
+*.sqlite
+.env
+.pytest_cache
+.ruff_cache
+.mypy_cache
+*.log

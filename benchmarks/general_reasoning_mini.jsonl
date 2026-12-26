@@ -1,0 +1,12 @@
+{"id":"gr-01","prompt":"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Answer yes or no.","expected_output":"yes","category":"logical_reasoning","language":"en"}
+{"id":"gr-02","prompt":"What is the capital city of France? Answer with just the city name.","expected_output":"Paris","category":"question_answering","language":"en"}
+{"id":"gr-03","prompt":"Which planet is known as the Red Planet? Answer with one word.","expected_output":"Mars","category":"question_answering","language":"en"}
+{"id":"gr-04","prompt":"If today is Monday, what day of the week will it be in 3 days? Answer with one word.","expected_output":"Thursday","category":"logical_reasoning","language":"en"}
+{"id":"gr-05","prompt":"Which gas do plants primarily absorb from the atmosphere during photosynthesis? Answer with one or two words.","expected_output":"carbon dioxide","category":"general_reasoning","language":"en"}
+{"id":"gr-06","prompt":"A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How many cents does the ball cost? Answer with just the number.","expected_output":"5","category":"logical_reasoning","language":"en"}
+{"id":"gr-07","prompt":"What is the opposite of 'opaque'? Answer with one word.","expected_output":"transparent","category":"general_reasoning","language":"en"}
+{"id":"gr-08","prompt":"If Alice is taller than Bob, and Bob is taller than Carol, who is the shortest? Answer with one name.","expected_output":"Carol","category":"logical_reasoning","language":"en"}
+{"id":"gr-09","prompt":"How many continents are there on Earth in the standard seven-continent model? Answer with just the number.","expected_output":"7","category":"question_answering","language":"en"}
+{"id":"gr-10","prompt":"What is the chemical symbol for gold? Answer with the symbol only.","expected_output":"Au","category":"question_answering","language":"en"}
+{"id":"gr-11","prompt":"Complete the sequence: 2, 4, 8, 16, ? Answer with just the number.","expected_output":"32","category":"logical_reasoning","language":"en"}
+{"id":"gr-12","prompt":"Is water boiling at 100 degrees Celsius at sea level an exothermic or endothermic process? Answer with one word.","expected_output":"endothermic","category":"general_reasoning","language":"en"}

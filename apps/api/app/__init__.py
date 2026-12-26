@@ -1,0 +1,1 @@
+"""OpenBench AI FastAPI application."""

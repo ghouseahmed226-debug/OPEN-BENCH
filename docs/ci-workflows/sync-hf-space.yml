@@ -1,0 +1,27 @@
+name: Sync to Hugging Face Space
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  push-to-space:
+    runs-on: ubuntu-latest
+    if: ${{ vars.ENABLE_HF_SYNC == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+      - name: Push to Hugging Face Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN secret is not configured. Skipping Space deployment."
+            exit 0
+          fi
+          git remote add hf "https://ghouseahmed:${HF_TOKEN}@huggingface.co/spaces/ghouseahmed/OpenBench-AI"
+          git push hf HEAD:main

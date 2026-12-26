@@ -1,0 +1,8 @@
+{"id":"code-01","prompt":"Write the Python expression that returns the length of a list named items.","expected_output":"len(items)","category":"coding","language":"en"}
+{"id":"code-02","prompt":"In Python, what keyword is used to define a function?","expected_output":"def","category":"coding","language":"en"}
+{"id":"code-03","prompt":"Write a Python expression to reverse a string s using slicing.","expected_output":"s[::-1]","category":"coding","language":"en"}
+{"id":"code-04","prompt":"In SQL, which clause is used to filter rows before grouping?","expected_output":"WHERE","category":"coding","language":"en"}
+{"id":"code-05","prompt":"What HTTP status code indicates a resource was successfully created?","expected_output":"201","category":"coding","language":"en"}
+{"id":"code-06","prompt":"In Python, what built-in function converts a string '42' to an integer?","expected_output":"int","category":"coding","language":"en"}
+{"id":"code-07","prompt":"In Git, what command creates a new local branch and switches to it?","expected_output":"git checkout -b","category":"coding","language":"en"}
+{"id":"code-08","prompt":"In Python, which module computes SHA-256 cryptographic hashes?","expected_output":"hashlib","category":"coding","language":"en"}
